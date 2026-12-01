@@ -11,6 +11,7 @@ Building AI-powered applications and exploring automation systems.
 ## 🚀 Projects
 
 ### Personal Open Source Projects
+- 🔍 **[diffAdvisor](https://github.com/RafaelFleury/diffAdvisor)** - AI-powered code review and learning tool built with Tauri 2 (Rust + React/TypeScript).
 - 🤖 **[zo_computer_chat](https://github.com/RafaelFleury/zo_computer_chat)** - A powerful but simple chatbot interface that combines GLM-4.7 (via Z.AI) with Zo Computer's MCP server, giving the LLM access to 50+ cloud-based tools including file operations, third-party integrations, web browsing, and more.
 
 ### College Projects
